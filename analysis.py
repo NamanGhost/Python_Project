@@ -15,7 +15,7 @@ def analyze_rainfall(months, rainfall):
 def plot_rainfall(months, rainfall):
     plt.figure(figsize=(10,5))
     plt.plot(months, rainfall, marker='o')
-    plt.title("Monthly Rainfall Data")
+    plt.title("Mharastra Monthly Rainfall Data")
     plt.xlabel("Months")
     plt.ylabel("Rainfall (mm)")
     plt.grid(True)
